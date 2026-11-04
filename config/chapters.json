@@ -9,7 +9,7 @@
     {
       "id": "integers",
       "name": "Integers",
-      "available": false
+      "available": true
     },
     {
       "id": "divisibility",
