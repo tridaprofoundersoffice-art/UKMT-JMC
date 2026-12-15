@@ -9,7 +9,8 @@
     {
       "id": "integers",
       "name": "Integers",
-      "available": false
+      "available": true,
+      "worksheet": "worksheets/MO_Integers_Worksheet.pdf"
     },
     {
       "id": "divisibility",
