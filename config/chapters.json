@@ -15,7 +15,8 @@
     {
       "id": "divisibility",
       "name": "Divisibility",
-      "available": false
+      "available": true,
+      "worksheet": "worksheets/MO_Divisibility_Worksheet.pdf"
     },
     {
       "id": "factors-and-multiples",
